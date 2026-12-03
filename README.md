@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0485-max-consecutive-ones) |
+| [0523-continuous-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0424-longest-repeating-character-replacement) |
+| [0523-continuous-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0904-fruit-into-baskets) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0012-integer-to-roman) |
 | [0189-rotate-array](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0268-missing-number) |
+| [0523-continuous-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0523-continuous-subarray-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/1248-count-number-of-nice-subarrays) |
 | [1518-water-bottles](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/1518-water-bottles) |
 | [2235-add-two-integers](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/2235-add-two-integers) |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0209-minimum-size-subarray-sum) |
+| [0523-continuous-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0713-subarray-product-less-than-k) |
@@ -244,4 +248,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0581-shortest-unsorted-continuous-subarray) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
