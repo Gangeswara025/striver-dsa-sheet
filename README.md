@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0523-continuous-subarray-sum) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0344-reverse-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0905-sort-array-by-parity](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0905-sort-array-by-parity) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/1004-max-consecutive-ones-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0287-find-the-duplicate-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -256,5 +260,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Pigeonhole Principle
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0523-continuous-subarray-sum) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
