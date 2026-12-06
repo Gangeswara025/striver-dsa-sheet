@@ -1,17 +1,18 @@
 class Solution {
     public List<Integer> findDuplicates(int[] nums) {
-        ArrayList<Integer> list = new ArrayList<>();
+        List<Integer> result = new ArrayList<>();
 
-        Set<Integer> st = new HashSet<>();
+        for(int i = 0; i < nums.length; i++) {
 
-        for(int i=0; i<nums.length; i++) {
-            if(st.contains(nums[i])) {
-                list.add(nums[i]);
-            }
-            else {
-                st.add(nums[i]);
+            int index = Math.abs(nums[i]) - 1;
+
+            if(nums[index] < 0) {
+                result.add(Math.abs(nums[i]));
+            } else {
+                nums[index] = -nums[index];
             }
         }
-        return list;
+
+        return result;
     }
 }
