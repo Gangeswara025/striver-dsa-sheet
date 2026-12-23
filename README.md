@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0303-range-sum-query-immutable) |
 | [0414-third-maximum-number](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0485-max-consecutive-ones) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0209-minimum-size-subarray-sum) |
+| [0303-range-sum-query-immutable](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0303-range-sum-query-immutable) |
 | [0523-continuous-subarray-sum](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0560-subarray-sum-equals-k) |
@@ -300,4 +302,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0881-boats-to-save-people) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/Gangeswara025/striver-dsa-sheet/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
